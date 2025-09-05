@@ -1,0 +1,236 @@
+
+body{
+  height: 100vh;
+  margin: 0;
+  
+}
+
+.one{
+    
+    background-color: #1F2937;
+    color: aliceblue;
+    font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 150px;
+
+    
+    
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px; 
+    margin-bottom: 80px;
+
+
+}
+
+
+.logo{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.links, .subtext{
+    font-size: 18px;
+    color: #E5E7EB;
+    
+}
+
+
+ul {
+    display: flex;
+  list-style-type: none;
+  
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  
+}
+
+
+.maintitle{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.footer{
+    background-color: #1F2937;
+}
+
+
+
+.box {
+  flex: 1;
+  display: flex;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* вписать без сплющивания */
+  border-radius: 8px;
+}
+
+.start {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;    /* колонки равной высоты */
+  width: 100%;
+  max-width: 1200px;       /* такая же ширина, как у header */
+  gap: 50px;   /* расстояние между заголовком и картинкой */
+   
+    
+}
+
+.title {
+   
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  
+  
+  
+}
+
+.Sign, .container{
+  background-color: #3882F6;
+
+}
+
+.Sign{
+    width: 100px;
+    height: 40px;
+    color: #E5E7EB;
+    border-radius: 8px;
+    font-weight: 900;
+    border: none;
+    cursor: pointer;
+
+    }
+
+    .information{
+        font-size: 36px;
+        color: #1F2937;
+        font-weight: 900;
+        text-align: center;
+        margin: 50px;
+    }
+
+    .slidebar{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 80px;
+        margin-bottom: 100px;
+    }
+
+    .info{
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        max-width: 150px;
+        text-align: center;
+        
+    }
+    .info img{
+        height: 150px;
+        width: 150px;
+        border: 3px solid #3882F6;
+        border-radius: 12px;
+        margin-bottom: 12px;
+    }
+
+   .three{
+    background-color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    
+
+   }
+
+   .quote{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    font-style: italic;
+
+   }
+
+   .own{
+    width: 840px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    
+   }
+
+   .sign{
+    font-size: 24px;
+    margin-bottom: 100px;
+    font-weight: 800;
+   }
+
+   .for{
+    display: flex;
+    justify-content: center;
+   }
+   .container{
+    width: 900px;
+    height: 100px;
+    margin: 80px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+   }
+
+   .rightfooter{
+    width: 100px;
+    height: 40px;
+    color: #E5E7EB;
+    border-radius: 8px;
+    font-weight: 900;
+    border: 3px solid #E5E7EB;
+    cursor: pointer;
+    background-color: #3882F6;
+   }
+
+   .uptext{
+    color: #E5E7EB;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 6px;
+
+   }
+
+   .bottomtext{
+    color: antiquewhite;
+   }
+
+   .footer{
+    color: #E5E7EB;
+    text-align: center;
+    padding: 30px;
+   }
+
+
+
+
+
+
